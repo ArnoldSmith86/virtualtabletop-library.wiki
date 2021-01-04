@@ -1,6 +1,6 @@
 # Games
 
-To be included in the library, your game has to comply to these guidelines:
+## To be included in the library, your game has to comply to these guidelines:
 
 1. You have **permission for everything** the game uses.
    1. You either created the layout or assets yourself or have explicit permission to use them.
