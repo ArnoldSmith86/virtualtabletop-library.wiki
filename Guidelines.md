@@ -1,6 +1,6 @@
 # Games
 
-### To be included in the library, your game has to comply to these guidelines:
+### To be included in the library, your game MUST comply with these guidelines:
 
 1. You have **permission for everything** the game uses.
    1. You either created the layout or assets yourself or have explicit permission to use them.
@@ -10,6 +10,11 @@
 3. **If** you built a game that's similar to a published game, make sure **not to use its real name** in the game or its metadata - only in the similar to column in the library list.
    To be safe, leave the BGG link and rules link (unless you wrote the rules yourself) in the game metadata empty.
 4. If your game has multiple variants, please make sure that the field **attribution for every variant** contains everything used by that variant. Always assume that someone saves only one variant they're interested in.
+
+### To be included in the library, your game SHOULD follow these guidelines:
+1. Use simple control mechanisms.  The rules may be complex, but the room mechanics should be easily understood by everyone.
+2. Design considering playability for people who do not speak your language.  Many games are language specific, but many are not.  If possible, include graphical elements rather than text so the room mechanics can be easily interpreted by everyone.
+3. Be a game you know how to play and test the game. Even simple games can benefit from techniques available in on online environment to make automated tasks easier. And you will have to work around the limitations of the platform in some cases.  That is easier if you build a game you already know how to play.
 
 # Tutorials
 
