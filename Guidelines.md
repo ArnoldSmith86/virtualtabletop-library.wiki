@@ -15,6 +15,6 @@ To be included in the library, your game has to comply to these guidelines:
 
 For the tutorials also make sure you have **permission for everything** you use. Most of the time it's not necessary to use any external assets in a tutorial.
 
-Make sure that the global structure of all tutorials feels coherent if someone adds all of them to an empty room.
+Make sure that the global structure of all tutorials feels **coherent if someone adds all of them** to an empty room.
 
-At the same time make sure that each variant of each tutorial can stand on its own so it can easily be linked to from the wiki as examples.
+At the same time make sure that each variant of each tutorial can **stand on its own** so it can easily be linked to from the wiki as examples.
