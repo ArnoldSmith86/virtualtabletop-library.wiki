@@ -3,13 +3,13 @@
 ### To be included in the library, your game MUST comply with these guidelines:
 
 1. You have **permission for everything** the game uses.
-   1. You either created the layout or assets yourself or have explicit permission to use them.
+   1. You either created the layout or assets yourself or have explicit permission to use them and share that permission with the library managers.
    2. The best way is for everything to be licensed under a Creative Commons license or to be in the public domain.
    3. Make sure every asset, the library preview image and the layout itself (the JSON) is covered in the field **attribution**.
+   4. If your game has multiple variants, please make sure that the field **attribution for every variant** contains everything used by that variant. Always assume that someone saves only one variant they're interested in.
 2. Make sure that the **metadata** is as complete as possible.
-3. **If** you built a game that's similar to a published game, make sure **not to use its real name** in the game or its metadata - only in the similar to column in the library list.
-   To be safe, leave the BGG link and rules link (unless you wrote the rules yourself) in the game metadata empty.
-4. If your game has multiple variants, please make sure that the field **attribution for every variant** contains everything used by that variant. Always assume that someone saves only one variant they're interested in.
+3. **If** you built a game that's similar to a published game, make sure **not to use its real name** in the game or its metadata - only in the similar to column in the library list. To be safe, leave the BGG link and rules link (unless you wrote the rules yourself) in the game metadata empty.
+4. Upload the VTT file to public library channel in Discord when ready for review and publication.
 
 ### To be included in the library, your game SHOULD follow these guidelines:
 1. Use simple control mechanisms.  The rules may be complex, but the room mechanics should be easily understood by everyone.
