@@ -16,6 +16,9 @@
 2. Design considering playability for people who do not speak your language.  Many games are language specific, but many are not.  If possible, include graphical elements rather than text so the room mechanics can be easily interpreted by everyone.
 3. Be a game you know how to play and test the game. Even simple games can benefit from techniques available in on online environment to make automated tasks easier. And you will have to work around the limitations of the platform in some cases.  That is easier if you build a game you already know how to play.
 
+### When possible, consider designing UN games by using little to no text:
+Please review the [Guidelines for UN games](https://github.com/ArnoldSmith86/virtualtabletop-library/wiki/Guidelines-for-UN-(Universal)-Games)
+
 # Tutorials
 
 For the tutorials also make sure you have **permission for everything** you use. Most of the time it's not necessary to use any external assets in a tutorial.
