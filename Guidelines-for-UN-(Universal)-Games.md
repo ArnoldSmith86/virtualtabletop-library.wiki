@@ -41,7 +41,7 @@ The following list contains the recommended Unicode symbol and the equivalent ga
 * Columns: ▥
 * Player:💻︎
 * Player number: ❶❷❸❹❺❻❼❽❾❿ ➀➁➂➃➄➄➆➇➈➉
-* Hand: 🖐︎🖐︎
+* Hand: 🖐︎
 * Pile: 🗍
 * Cards: ▯▮⬡⬢⬣⬠⬟
 * Deck suits: ♠♣♥♦🃏︎
