@@ -1,6 +1,6 @@
 ## Background
 
-UN games are games that have no text (or almost no text) in any language.  Many games can be developed using this guidelines and it is our hope that developers will consider using symbols, colors, and images to guide users without the need for text when the game allows.  Specifically, we have prepared recommended Unicode symbols for most common game mechanics below and encourage game creators to use those.
+UN games are games that have no text (or almost no text) in any language.  Many games can be developed using these guidelines and it is our hope that developers will consider using symbols, colors, and images to guide users without the need for text when the game allows.  Specifically, we have prepared recommended Unicode symbols for most common game mechanics below and encourage game creators to use those.
 
 ## Importance
 
