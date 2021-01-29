@@ -32,7 +32,8 @@ The following list contains the recommended Unicode symbol and the equivalent ga
 * Rotate (left/right): ⭯⭮
 * Move something (left/up/right/down): 🡄🡅🡆🡇
 * Start: ⯈
-* Discard/Close: 🞬
+* Close: 🞬
+* Discard: 🗑
 * Sort: ⭾
 * Loop/Repeat: ⭯⭮ (or in case of conflict with rotation: ⮔)
 * View: 👁︎
