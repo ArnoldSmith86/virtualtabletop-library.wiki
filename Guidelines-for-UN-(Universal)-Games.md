@@ -23,7 +23,7 @@ Making UN games when possible allows for the maximum number of people to have ac
 ## Unicode Characters
 The default green-on-green button in virtualtabletop.io can be easily replaced with Unicode symbols.  In most cases those symbols can be color-coded to blend with other game room elements.  Examples are provided in the [Assets library](https://virtualtabletop.io/Assets).
 
-The following list contains the recommended Unicode symbol and the equivalent game mechanic in English.  Note that in the actual game room, some Unicode symbols will look slightly different.  They vary in display below depending on your browser but they are rendered consistently on virtualtabletop.io.
+The following list contains the recommended Unicode symbol and the equivalent game mechanic in English.  Note that in the actual game room, some Unicode symbols will look slightly different.  They vary in display below depending on your browser but they are rendered a little bit more consistently on virtualtabletop.io, although there are still variations among browsers and operating systems.
 
 * Recall: ↷
 * Shuffle: 🔀︎
