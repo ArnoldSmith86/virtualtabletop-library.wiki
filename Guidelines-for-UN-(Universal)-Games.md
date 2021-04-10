@@ -1,6 +1,6 @@
 ## Background
 
-UN games are games that have no text (or almost no text) in any language.  Many games can be developed using these guidelines and it is our hope that developers will consider using symbols, colors, and images to guide users without the need for text when the game allows.  Specifically, we have prepared recommended Unicode symbols for most common game mechanics below and encourage game creators to use those.
+UN games are games that have no text (or almost no text) in any language.  Many games can be developed using these guidelines and it is our hope that developers will consider using symbols, colors, and images to guide users without the need for text when the game allows.  Specifically, we have designed our own custom icons for most common game mechanics below and encourage game creators to use those.
 
 ## Importance
 
@@ -10,7 +10,7 @@ Making UN games when possible allows for the maximum number of people to have ac
 
 ## Key Principles
 * Use cards and other game pieces with little to no text
-* Use Unicode images instead of text
+* Use the VirtualTabletop.io custom icons instead of text
 * Color-code players when possible
 * Keep in mind limitations of those who are color-blind and consider also providing numbers or simple shapes (such as square, circle, diamond, cross, heart, etc.) to differentiate players
 * Keep the game mechanics as simple as possible so that explanatory notes are not needed
@@ -21,9 +21,9 @@ Making UN games when possible allows for the maximum number of people to have ac
 * Small details in game pieces or boards that are not essential to the game being played (but avoid if possible as the players may not know that the text is trivial)
 
 ## Unicode Characters
-The default green-on-green button in virtualtabletop.io can be easily replaced with Unicode symbols.  In most cases those symbols can be color-coded to blend with other game room elements.  Examples are provided in the [Assets library](https://virtualtabletop.io/Assets).
+The default green-on-green button in virtualtabletop.io can be easily replaced with custom images.  In the case of the ones listed below, they can also be color-coded (through the svgReplaces function) to blend with other game room elements.  Examples are provided in the [Assets library](https://virtualtabletop.io/Icons) and are also available as a room from the public library.
 
-The following list contains the recommended Unicode symbol and the equivalent game mechanic in English.  Note that in the actual game room, some Unicode symbols will look slightly different.  They vary in display below depending on your browser but they are rendered a little bit more consistently on virtualtabletop.io, although there are still variations among browsers and operating systems.
+The following list contains the recommended universal game symbol and the equivalent game mechanic in English.
 
 * Recall: ↷
 * Shuffle: 🔀︎
