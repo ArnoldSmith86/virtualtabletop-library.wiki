@@ -22,33 +22,3 @@ Making UN games when possible allows for the maximum number of people to have ac
 
 ## Unicode Characters
 The default green-on-green button in virtualtabletop.io can be easily replaced with custom images.  In the case of the ones listed below, they can also be color-coded (through the svgReplaces function) to blend with other game room elements.  Examples are provided in the [Assets library](https://virtualtabletop.io/Icons) and are also available as a room from the public library.
-
-The following list contains the recommended universal game symbol and the equivalent game mechanic in English.
-
-* Recall: ↷
-* Shuffle: 🔀︎
-* Reset/Restart: 🔄︎
-* Deal: ⮣
-* Rotate (left/right): ⭯⭮
-* Move something (left/up/right/down): 🡄🡅🡆🡇
-* Start: ⯈
-* Close: 🞬
-* Discard: 🗑
-* Sort: ⭾
-* Loop/Repeat: ⭯⭮ (or in case of conflict with rotation: ⮔)
-* View: 👁︎
-* Grid: ▦
-* Lines: ▤
-* Columns: ▥
-* Player:💻︎
-* Player number: ❶❷❸❹❺❻❼❽❾❿ ➀➁➂➃➄➄➆➇➈➉
-* Hand: 🖐︎
-* Pile: 🗍
-* Cards: ▯▮⬡⬢⬣⬠⬟
-* Deck suits: ♠♣♥♦🃏︎
-* Deal to hand: ⮣🖑
-* Deal to grid: ⮣▦
-* Deal 3 cards: ⮣3
-* Deal 3 cards to hand: ⮣3🖑
-* Player 1: 💻︎➀
-* Change screen: 📺︎♻︎
