@@ -21,8 +21,14 @@ Please review the [Guidelines for UN (Universal) Games](https://github.com/Arnol
 
 # Tutorials
 
-For the tutorials also make sure you have **permission for everything** you use. Most of the time it's not necessary to use any external assets in a tutorial.
+For the tutorials, let us know what tutorial you have written or are working on in the #tutorials channel in Discord.
+
+Make sure you have **permission for everything** you use. Most of the time it's not necessary to use any external assets in a tutorial.
 
 Make sure that the global structure of all tutorials feels **coherent if someone adds all of them** to an empty room.
 
 At the same time make sure that each variant of each tutorial can **stand on its own** so it can easily be linked to from the wiki as examples.
+
+# Assets
+
+If you have created, or have **permission to use**, images, designs, cards, dice, etc. and you want to share those assets with everyone, provide the .vtt file in the #assets channel in Discord.
